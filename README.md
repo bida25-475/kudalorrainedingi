@@ -1,2 +1,0 @@
-# kudalorrainedingi
-Gilbert consultants
